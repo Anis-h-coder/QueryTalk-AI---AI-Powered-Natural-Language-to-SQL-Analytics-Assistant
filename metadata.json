@@ -1,0 +1,6 @@
+{
+  "name": "QueryTalk AI",
+  "description": "Natural Language to SQL agent that translates English questions to SQL, explains them, executes safely on local CSVs or SQLite databases, and visualizes results with auto-suggested charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
