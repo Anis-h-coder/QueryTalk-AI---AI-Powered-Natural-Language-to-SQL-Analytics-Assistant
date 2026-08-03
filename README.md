@@ -20,7 +20,39 @@ QueryTalk AI is a full-stack web application that allows users to ask questions 
 - **LLM**: Gemini 3.5 Flash via official Google GenAI SDK
 
 ---
+# 📸 Application Screenshots
+## 🏠 Home Page
 
+Start by selecting a sample e-commerce database or uploading your own CSV/SQLite file. QueryTalk AI provides suggested natural language queries to help users get started quickly.
+
+<img width="1919" height="1003" alt="Screenshot 2026-08-03 160938" src="https://github.com/user-attachments/assets/55e5e7bd-e6a5-4356-b7f1-1a7cca274864" />
+
+---
+
+## 💬 Natural Language to SQL
+
+Ask questions in plain English and let QueryTalk AI generate optimized SQL queries with clear explanations before execution.
+
+<img width="1903" height="1007" alt="Screenshot 2026-08-03 161022" src="https://github.com/user-attachments/assets/bc3b85bc-69ea-4087-8a09-596763c5e935" />
+
+---
+
+## 📊 Query Results
+
+View generated SQL, plain-English explanations, and structured query results in an interactive table with export support.
+
+<img width="1428" height="1003" alt="Screenshot 2026-08-03 161045" src="https://github.com/user-attachments/assets/4740aadb-87a5-46d2-ac79-0f196f6ccd68" />
+
+---
+
+## 📈 AI Chart Visualization
+
+Automatically visualize query results using intelligent chart suggestions, including bar, line, and pie charts for easier data analysis.
+
+<img width="1428" height="999" alt="Screenshot 2026-08-03 161116" src="https://github.com/user-attachments/assets/761cd685-54f5-4a32-bb11-acdc60178c23" />
+
+
+---
 ## Local Setup Instructions
 
 Follow these steps to run the application locally on your computer.
